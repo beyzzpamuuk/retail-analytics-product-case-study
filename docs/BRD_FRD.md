@@ -52,7 +52,7 @@ Global Superstore veri setini doğrulayan, tekrarlayan sipariş kayıtlarını t
 
 Sistemin veri yükleme, doğrulama, filtreleme, boş durum (empty state) yönetimi ve rapor dışa aktarma adımları aşağıdaki süreç akışında tanımlanmıştır:
 
-![BPMN Süreç Akış Şeması](bpmn_workflow.png)
+![BPMN Süreç Akış Şeması](cen445_bpmn_workflow.png)
 
 ---
 
