@@ -1,6 +1,6 @@
 # Business & Functional Requirements Document (BRD / FRD)
 **Proje Adı:** Global Superstore – Retail Sales & Profitability Analytics Dashboard  
-**Doküman Sahibi (IT Business Analyst / Product Owner):** Beyza Pamuk  
+**Doküman Sahibi (IT Business Analyst Adayı / Product Owner Adayı):** Beyza Pamuk  
 **Tarih:** Aralık 2026  
 **Durum:** Onaylandı (Sprint 1 Kapsamı)
 
