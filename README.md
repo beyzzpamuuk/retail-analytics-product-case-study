@@ -1,8 +1,36 @@
-# Global Superstore - Sales & Profit Explorer
+# Retail Sales & Profitability Analytics — Product & Business Analysis Case Study
+
+**Role:** IT Business Analyst / Product Owner  
+**Methodologies & Artifacts:** Agile Scrum (Jira), BPMN 2.0 Process Modeling, BRD & FRD Documentation  
+**Tech Stack:** Python, Streamlit, Plotly, Scikit-Learn (K-Means & Random Forest)
+
+> *Note: This repository is an independent product and business analysis case study built upon the analytical engine originally developed for the CEN445 course (`cen445-datavis-dashboard`).*
+
+---
+
+## 📌 Business Case & Problem Statement
+In retail operations, tracking top-line revenue alone masks severe profitability erosion across product sub-categories and discounting policies. Exploratory analysis revealed that high-revenue segments such as **Tables** generate net losses, and **92.5% of the 10,361 order lines discounted above 30% result in negative profit** *(observed statistical association, not causal inference)*.
+
+To bridge raw data science outputs with executive decision-making, this case study defines the end-to-end **business requirements, functional specifications, system process workflows, and Agile product backlog**.
+
+---
+
+## 📂 Business Analysis & Product Deliverables
+
+* **[Business & Functional Requirements Document (BRD / FRD)](docs/BRD_FRD.md):** Executive summary, As-Is vs. To-Be analysis, project scope, stakeholder matrix, functional requirements (`FR-01` – `FR-04`), non-functional requirements (`NFR-01` – `NFR-03`), assumptions, and constraints.
+* **[BPMN 2.0 Process Workflow Diagram](docs/bpmn_workflow.png):** End-to-end system workflow covering data ingestion, schema validation, composite basket deduplication (`Basket ID`), dynamic filtering, empty-state handling, and CSV/PDF report exports.
+* **Agile Scrum Backlog (Jira):**
+  * **Epic:** *Retail Sales & Profitability Analytics Dashboard*
+  * **User Stories & Tasks:** Data validation & composite basket identity (`SCRUM-5`), dynamic filtering & KPI cards (`SCRUM-6`), multi-dimensional visualizations & exports (`SCRUM-7`), explanatory ML models (`SCRUM-9`), and UX/accessibility & empty-state handling (`SCRUM-10`).
+
+---
+
+# Technical Implementation & Analytical Documentation
+
 
 An interactive **Python / Streamlit / Plotly** dashboard for CEN445. Explore where sales concentrate, where margins disappear, how products co-occur, and what recorded transaction attributes reveal about profitability.
 
-**Team:** Beyza Pamuk, Sultan Kayı, Nasibe Gül Çetin.
+**Author / Analyst Intern:** Beyza Pamuk
 
 **Repository:** https://github.com/beyzzpamuuk/cen445-datavis-dashboard
 
